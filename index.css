@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    min-height: 100vh;
+    background-color:#e6eff6;
+    
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    background-color: #eee;
+    box-shadow: 10px 10px 10px rgb(176, 173, 173);
+    
+}
+.card .top {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background-color: #ffffff;
+    gap: 15px;
+
+}
+.card .top .join {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: #47958e;
+    
+
+}
+.card .top .day {
+    font-size: 20px;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+    color:rgb(247, 247, 82);
+    
+   
+}
+.card .top .lorem25 {
+    line-height: 1.5;
+    font-size: 15px;
+    font-weight: bold;
+    color: #b2b2b2;
+
+
+}
+.card .bottom {
+    display: flex;
+    height: 300px;
+  
+}
+.card .bottom .left {
+    flex: 1;
+    padding: 50px;
+    background-color:#2bb3b1;
+   
+    
+
+}
+.card .bottom .right {
+ flex: 1;
+ padding: 50px;
+ background-color:#4abebd;
+   
+}
+.card .bottom .left .month {
+    font-size: 18px;
+    font-family: sans-serif;
+    color: white;
+    margin-bottom: 20px;
+    
+}
+.card .bottom .left .price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+.card .bottom .left .price span {
+    font-size: 32px;
+    font-weight: bold;
+    font-family:sans-serif;
+    color: #ffffff;
+    
+}
+.card .bottom .left .price .per {
+    color: #b2b2b2;
+   
+}
+.card .bottom .left .access {
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+   margin-bottom: 30px;
+}
+.card .bottom .left .sign a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    background-color: #bfdf32;
+    padding: 12px 0;
+    border-radius: 5px;
+    height: 50px;
+    transition: .3s ease-in;
+
+
+}
+.card .bottom .left .sign a:hover {
+    transform: scale(1.1);
+}
+.card .bottom .right .why {
+    color: white; 
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.card .bottom .right .lorem26 {
+    color: #86e5e3;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
